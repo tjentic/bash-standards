@@ -1,0 +1,10 @@
+{
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "description": "Apply the Bash engineering conventions to implementation and review of Bash scripts.",
+  "name": "bash",
+  "skills": [
+    "./skills/conventions/"
+  ]
+}
