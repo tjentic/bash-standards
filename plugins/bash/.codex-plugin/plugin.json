@@ -1,0 +1,10 @@
+{
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "description": "Apply the selected Bash and shell scripting conventions to implementation and review.",
+  "name": "bash",
+  "skills": [
+    "./skills/conventions/"
+  ]
+}
