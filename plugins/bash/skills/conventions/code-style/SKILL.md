@@ -1,6 +1,6 @@
 ---
 name: code-style
-description: "Use when writing, editing or reviewing any Bash or POSIX sh script: quoting, tests, functions, arrays, reading input, globbing or formatting."
+description: "Use when writing, editing or reviewing Bash, in a script or inline such as a CI run: step: quoting, tests, functions, arrays, reading input, globbing or formatting."
 ---
 
 # Bash code style
