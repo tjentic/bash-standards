@@ -1,6 +1,6 @@
 ---
 name: naming
-description: Use when naming or renaming a shell script, a sourced library, a function, a variable or an environment variable.
+description: Use when naming or renaming a shell script, sourced library, function, variable or environment variable.
 ---
 
 # Bash naming

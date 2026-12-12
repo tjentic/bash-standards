@@ -1,6 +1,6 @@
 ---
 name: toolchain
-description: Use when choosing between Bash and POSIX sh, writing a shebang, configuring ShellCheck or shfmt, or setting up the lint and test gate for shell scripts.
+description: Use when choosing between Bash and POSIX sh, writing a shebang, configuring ShellCheck or shfmt, or setting up the shell lint and test gate.
 ---
 
 # Bash toolchain

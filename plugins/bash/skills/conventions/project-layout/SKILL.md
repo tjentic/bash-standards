@@ -1,6 +1,6 @@
 ---
 name: project-layout
-description: Use when creating a shell script or a repository of scripts, deciding where a command, library or test lives, or ordering the parts of a script.
+description: Use when creating a shell script or a repository of scripts, placing a command, library or test, or ordering the parts of a script.
 ---
 
 # Bash project layout

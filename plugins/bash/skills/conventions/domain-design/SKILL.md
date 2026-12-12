@@ -1,6 +1,6 @@
 ---
 name: domain-design
-description: Use when deciding whether a task belongs in a shell script, designing a script's interface of arguments, environment, streams and exit status, or modelling its data.
+description: Use when deciding whether a task belongs in a shell script, or designing a script's arguments, environment variables, input and output streams, exit status or data.
 ---
 
 # Bash domain design
