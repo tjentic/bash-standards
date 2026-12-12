@@ -1,6 +1,6 @@
 ---
 name: dependency-selection
-description: Use when writing shell that calls an external command, parses JSON or other structured data, downloads a tool, or relies on GNU or BSD behaviour.
+description: Use when writing or reviewing shell that calls an external command, parses JSON or other structured data, downloads a tool, or relies on GNU or BSD behaviour.
 ---
 
 # Bash dependency selection
