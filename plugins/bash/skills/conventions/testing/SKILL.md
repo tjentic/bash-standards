@@ -1,6 +1,6 @@
 ---
 name: testing
-description: Use when writing, laying out or running tests for shell scripts with bats, including stubbing commands and isolating the filesystem.
+description: Use when writing, laying out or running bats tests for shell scripts, including stubbing commands and isolating the filesystem.
 ---
 
 # Bash testing

@@ -1,6 +1,6 @@
 ---
 name: error-handling
-description: Use when a Bash script sets strict mode, handles a failing command, reports an error, chooses an exit status, or cleans up with a trap.
+description: Use when writing or reviewing a Bash script's strict mode, failure checks, error messages, exit statuses or trap cleanup.
 ---
 
 # Bash error handling

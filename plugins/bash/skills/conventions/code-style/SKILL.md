@@ -1,6 +1,6 @@
 ---
 name: code-style
-description: Use when writing or reviewing Bash syntax and idioms, including quoting, tests, functions, arrays, reading input, globbing and formatting.
+description: "Use when writing, editing or reviewing any Bash script: quoting, tests, functions, arrays, reading input, globbing or formatting."
 ---
 
 # Bash code style

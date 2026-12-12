@@ -1,6 +1,6 @@
 ---
 name: code-excerpts
-description: Use when quoting a shell script in a review, an explanation or another written answer.
+description: Use when quoting shell code in a review, explanation, chat reply or pull request comment.
 ---
 
 # Shell code excerpts
