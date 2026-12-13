@@ -25,7 +25,11 @@ Every tjentic plugin is installed from one marketplace, `tommystandards/marketpl
 - **Claude Code.** Run `claude plugin marketplace add tommystandards/marketplace`, then `claude plugin install bash@tjentic --scope local`.
 - **Codex.** Run `codex plugin marketplace add tommystandards/marketplace`, then `codex plugin add bash@tjentic`.
 
-A project or client set up before 13 Dec 2026 names `tjentic/marketplace`. GitHub redirects that address to `tommystandards/marketplace`, so it keeps working, and `repo-standards apply .` rewrites a project's settings to the new address.
+A project or client set up before 13 Dec 2026 names `tjentic/marketplace` or `tjentic/plugin-template`. Move it to the new home:
+
+- **A project.** Run `repo-standards apply . --workflow` from plugin-template's current `main`. It rewrites the marketplace address in both clients' settings and a generated `repository-standards.yml` caller.
+- **Claude Code.** Run `claude plugin marketplace remove tjentic`, then `claude plugin marketplace add tommystandards/marketplace`.
+- **Codex.** Run `codex plugin marketplace remove tjentic`, then `codex plugin marketplace add tommystandards/marketplace`.
 
 For an existing project, run `repo-standards apply . --select bash` from [plugin-template](https://github.com/tommystandards/plugin-template#set-up-a-repository) to select it in both clients' project settings.
 
